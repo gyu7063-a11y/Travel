@@ -317,7 +317,7 @@ const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const mapUrl=q=>/^https?:/.test(q)?q:"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(q);
 const amapUrl=q=>"https://uri.amap.com/search?keyword="+encodeURIComponent(q)+"&city="+encodeURIComponent(CONFIG.amapCity||"")+"&callnative=1";
-const mapBtn=(q,t="🗺️ 지도",c="lbtn map")=>{if(!q)return"";const g=`<a class="${c}" href="${mapUrl(q)}" target="_blank" rel="noopener">${CONFIG.amap?(t==="🗺️"?"G":"🗺️ 구글"):t}</a>`;
+const mapBtn=(q,t="🗺️ 지도",c="lbtn map")=>{if(!q)return"";const isA=/amap\.com/.test(q);const g=`<a class="${c}" href="${mapUrl(q)}" target="_blank" rel="noopener">${isA?(t==="🗺️"?"🧭":"🧭 가오더"):CONFIG.amap?(t==="🗺️"?"G":"🗺️ 구글"):t}</a>`;
   return CONFIG.amap&&!/^https?:/.test(q)?`<a class="${c}" href="${amapUrl(q)}" target="_blank" rel="noopener">${t==="🗺️"?"🧭":"🧭 가오더"}</a>`+g:g};
 const W=["일","월","화","수","목","금","토"];
 const dShort=d=>{const x=new Date(d+"T00:00");return `${x.getMonth()+1}/${x.getDate()} (${W[x.getDay()]})`};
