@@ -352,6 +352,27 @@ const CONFIG = {
     { emoji: "🥢", name: "뤄춘거 생지엔", local: "萝春阁", q: "萝春阁 浙江中路", desc: "2026년 1월 다시 문을 연 100년 생지엔 노포. 한정 수량이라 일찍 매진", est: "4개 9위안",
       menu: [["생지엔", "生煎", "9/4개"]], tags: ["아침 일찍", "난징동루 근처"] }
   ],
+  mealPlans: [
+    { title: "식사 코스 안 ① (검토 중)", note: "생각 중인 안 하나 · 영업시간·가격은 받은 자료 기준이라 출발 전 한 번 더 확인", days: [
+      { label: "12/5 (토) · 베이징덕 & 양꼬치", meals: [
+        { meal: "아침", name: "샤오양성젠", local: "小杨生煎", where: "인민광장·난징동루 지점", q: "小杨生煎 南京东路", menu: "기본/새우 생지엔(生煎包) · 달콤한 두유(甜豆浆)", hours: "07:00~21:30", est: "25~35" },
+        { meal: "점심", name: "샤오다둥", local: "小大董", where: "인민광장 신세계성(新世界城) 6층", q: "小大董 新世界城", menu: "북경오리 반 마리(半只)+전병 · 탕추리지(糖醋里脊) 또는 버섯 리조또(牛肝菌烩饭) · 토마토 바삭 버섯 샐러드(番茄脆菇沙拉)", hours: "11:00~21:30", est: "220~260" },
+        { meal: "저녁", name: "헌지우이치엔 (양꼬치)", local: "很久以前只是家串店", where: "윈난남로점 (인민광장 인근)", q: "很久以前只是家串店 云南南路", menu: "양고기 꼬치(呼伦贝尔羊肉串) · 구운 빵(烤面包片) · 부추구이(烤韭菜) · 옥수수", hours: "11:00~익일 03:00", est: "160~220" }
+      ], tip: "토요일 저녁 헌지우이치엔은 대기가 매우 길어요 → 오후 5시 반쯤 다종디엔핑(大众点评) 앱에서 원격 줄서기 번호표 미리" },
+      { label: "12/6 (일) · 훠궈 & 마늘 룽샤", meals: [
+        { meal: "아침", name: "자자탕바오", local: "佳家汤包", where: "황허루점 (인민광장역 인근)", q: "佳家汤包 黄河路", menu: "돼지고기/게살 샤오롱바오(鲜肉/蟹粉小笼) · 계란국(蛋丝汤) 또는 鸡鸭血汤", hours: "07:30~20:00 (재료 소진 시 마감)", est: "50~70" },
+        { meal: "점심", name: "하이디라오", local: "海底捞", where: "난징동루 제일백화점(第一百货) 5층", q: "海底捞 南京东路 第一百货", menu: "4칸 탕 (토마토·마라 2칸 + 맑은 탕 2칸) · 소·양고기 · 새우완자(虾滑) · 두부피·청경채", hours: "10:00~22:30", est: "220~280" },
+        { meal: "저녁", name: "후샤오팡 (마늘 룽샤)", local: "沪小胖", where: "신천지·화이하이중로점", q: "沪小胖 淮海中路", menu: "시그니처 마늘 룽샤(蒜泥小龙虾) · 비빔면 사리(拌面, 필수)", hours: "11:00~익일 02:00", est: "240~300" }
+      ], tip: "200위안 넘는 곳(샤오다둥·하이디라오·후샤오팡)은 카카오페이·토스페이 바코드(Alipay+ 로고)로 결제하거나 200위안 이하로 나눠 결제해 수수료 3% 피하기" },
+      { label: "12/7 (월) · 디즈니랜드", meals: [
+        { meal: "아침", name: "숙소 근처 로컬 가게·편의점", local: "鸡蛋灌饼", where: "디즈니 출발 전", q: "", menu: "지단관빙(鸡蛋灌饼, 중국식 계란 크레페) · 따뜻한 또우장 또는 편의점 커피·샌드위치", hours: "", est: "25~35" },
+        { meal: "점심·저녁", name: "디즈니랜드 안 식당", local: "上海迪士尼乐园", where: "바보사 바운티 / 로열 뱅큇 홀 등", q: "", menu: "바비큐 폭립 플래터 · 미키 피자 등 단품 · 칠면조 다리 간식", hours: "파크 운영시간", est: "끼니당 160~220" }
+      ]},
+      { label: "12/8 (화) · 출국일", meals: [
+        { meal: "아침", name: "타오위안쥐안춘", local: "桃园眷村", where: "신천지/난징시루 인근", q: "桃园眷村 上海", menu: "또우장 + 요우티아오(油条) 세트 · 대만식 주먹밥(饭团)", hours: "07:30~21:30", est: "60~80" }
+      ]}
+    ], summary: "주말(토·일) 메인 4끼 식비는 2인 약 850~1,060위안 (음료·주류에 따라 10~15% 차이)" }
+  ],
   shops: [
     { area: "📍 난징동루 · 와이탄", items: [ { name: "난징동루 보행가", info: "대형 매장·기념품", q: "南京东路步行街" }, { name: "예원상성", info: "전통 기념품·간식", q: "豫园商城" } ] },
     { area: "📍 신천지 · 조계지", items: [ { name: "신천지 북리/남리", info: "카페·브랜드숍", q: "上海新天地" }, { name: "안푸루", info: "편집숍·카페", q: "安福路" }, { name: "티엔즈팡", info: "공방·소품", q: "田子坊" } ] },
@@ -418,6 +439,18 @@ $("foodList").innerHTML=CONFIG.food.map(r=>`<div class="card rest"><div class="t
   ${r.menu&&r.menu.length?`<table class="cmp" style="font-size:13px;margin:6px 0"><thead><tr><th style="width:auto">추천 메뉴</th><th>현지어 표기</th><th>예상가</th></tr></thead>${r.menu.map(x=>`<tr><td>${esc(x[0])}</td><td class="jp"><b>${esc(x[1])}</b></td><td style="white-space:nowrap">${esc(x[2])}</td></tr>`).join("")}</table>`:""}
   ${r.est?`<div class="muted" style="font-size:12.5px">💰 ${esc(r.est)} (예상)</div>`:""}
   <div>${(r.tags||[]).map(t=>`<span class="tag">${esc(t)}</span>`).join("")}</div><div class="linkrow">${mapBtn(r.q)}</div></div>`).join("");
+
+/* meal plans (선택) */
+if(CONFIG.mealPlans&&CONFIG.mealPlans.length){const w=document.createElement("div");
+  w.innerHTML=CONFIG.mealPlans.map(p=>`<h2 class="sec" style="margin-top:4px">🍱 ${esc(p.title)}</h2>${p.note?`<div class="notice" style="margin:0 0 10px">${esc(p.note)}</div>`:""}
+  ${p.days.map(d=>`<div class="card"><h3>${esc(d.label)}</h3>${d.meals.map(m=>`<div style="border-top:1px solid #eee;padding:8px 0">
+    <div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><div><span class="tag gold">${esc(m.meal)}</span> <b>${esc(m.name)}</b> <span class="jp muted" style="font-size:13px">${esc(m.local||"")}</span></div><b style="white-space:nowrap">${esc(m.est)}${/^[\d~ ]+$/.test(m.est)?" 위안":" 위안"}</b></div>
+    ${m.where?`<div class="muted" style="font-size:13px">📍 ${esc(m.where)}${m.hours?" · 🕒 "+esc(m.hours):""}</div>`:""}
+    <div style="font-size:13.5px;margin-top:3px">${esc(m.menu)}</div>${m.q?`<div class="linkrow">${mapBtn(m.q)}</div>`:""}</div>`).join("")}
+    ${d.tip?`<div class="notice" style="margin:6px 0 0">💡 ${esc(d.tip)}</div>`:""}</div>`).join("")}
+  ${p.summary?`<div class="card" style="background:#fff6df"><b>💰 ${esc(p.summary)}</b> <span class="muted">(2인 기준)</span></div>`:""}
+  <h2 class="sec">🍽️ 맛집 목록</h2>`).join("");
+  $("foodList").before(w)}
 $("shopList").innerHTML=CONFIG.shops.map(a=>`<div class="card"><h3>${a.area}</h3><ul class="menu">${a.items.map(x=>`<li><span><b>${esc(x.name)}</b> · ${esc(x.info||"")}</span>${mapBtn(x.q,"🗺️","lbtn")}</li>`).join("")}</ul></div>`).join("");
 (function(){const st=store.get("checks",{});$("checkList").innerHTML=CONFIG.checklist.map((c,i)=>`<label class="chk ${st[i]?"done":""}"><input type="checkbox" data-i="${i}" ${st[i]?"checked":""}><span>${esc(c)}</span></label>`).join("");
   $("checkList").querySelectorAll("input").forEach(cb=>cb.addEventListener("change",e=>{const s=store.get("checks",{});s[e.target.dataset.i]=e.target.checked;store.set("checks",s);e.target.parentElement.classList.toggle("done",e.target.checked)}))})();
